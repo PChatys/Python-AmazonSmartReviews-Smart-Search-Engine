@@ -20,5 +20,5 @@ checkpoints_amazon_pipeline/
 *.log
 
 checkpoints_amazon_pipeline/
-
+start.sh
 checkpoints_amazon_pipeline/
