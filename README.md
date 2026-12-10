@@ -1,4 +1,4 @@
-# 🛒 AmazonSmartReviews — Smart Search Engine
+# 🛒 AmazonSmartReviews - Smart Search Engine
 
 **AmazonSmartReviews** is a Big Data & AI full-stack web application for semantic product search and automated consumer review summarization. The system combines vector-based semantic search powered by **Apache Spark (PySpark MLlib)**, generative AI via **Google Gemini**, automated product image retrieval and visual verification using **OpenAI CLIP**, and a reactive web interface built with **SvelteKit**.
 
@@ -235,26 +235,26 @@ npm run dev -- --port 50012 --host
 
 ### 🔑 Authentication (`/api/auth`)
 
-* `POST /api/auth/register` – Register a new account (the first user with username `admin` is granted administrator privileges).
-* `POST /api/auth/login` – Authenticate user, check account lock status, and set the `access_token` (`HttpOnly`) cookie.
-* `POST /api/auth/logout` – Log out and clear the session cookie.
-* `GET /api/auth/me` – Retrieve currently authenticated user details from the JWT token.
+* `POST /api/auth/register` - Register a new account (the first user with username `admin` is granted administrator privileges).
+* `POST /api/auth/login` - Authenticate user, check account lock status, and set the `access_token` (`HttpOnly`) cookie.
+* `POST /api/auth/logout` - Log out and clear the session cookie.
+* `GET /api/auth/me` - Retrieve currently authenticated user details from the JWT token.
 
 ### 🔎 Catalog, Search & AI (`/api/search`, `/api/products`)
 
-* `GET /api/status` – Check API health status.
-* `GET /api/products/sample` – Fetch 10 random products for the home page.
-* `GET /api/categories` & `GET /api/categories/<category_name>?page=X` – Retrieve all categories and paginated products per category.
-* `GET /api/search/<query>?page=X&type=<semantic|title|id>` – Multi-mode search engine (PySpark MLlib / Regex / ID).
-* `GET /api/products/<product_id>` – Fetch product details along with any cached AI summary.
-* `GET /api/products/<product_id>/ai-summary?force=<true|false>` – Generate a pros & cons summary via Gemini AI (with a 30-minute MongoDB cache).
+* `GET /api/status` - Check API health status.
+* `GET /api/products/sample` - Fetch 10 random products for the home page.
+* `GET /api/categories` & `GET /api/categories/<category_name>?page=X` - Retrieve all categories and paginated products per category.
+* `GET /api/search/<query>?page=X&type=<semantic|title|id>` - Multi-mode search engine (PySpark MLlib / Regex / ID).
+* `GET /api/products/<product_id>` - Fetch product details along with any cached AI summary.
+* `GET /api/products/<product_id>/ai-summary?force=<true|false>` - Generate a pros & cons summary via Gemini AI (with a 30-minute MongoDB cache).
 
 ### 💬 User Reviews (`/api/products/<id>/reviews`, `/api/user/reviews`)
 
-* `GET /api/products/<product_id>/reviews` – Retrieve `approved` reviews (plus the logged-in user's own `pending` reviews).
-* `POST /api/products/<product_id>/reviews` – Submit a new review (initial status: `pending`).
-* `PUT / DELETE /api/products/<product_id>/reviews/<review_id>` – Edit (resets status to `pending`) or delete the user's own review.
-* `GET /api/user/reviews` – Fetch all reviews submitted by the current user along with product titles.
+* `GET /api/products/<product_id>/reviews` - Retrieve `approved` reviews (plus the logged-in user's own `pending` reviews).
+* `POST /api/products/<product_id>/reviews` - Submit a new review (initial status: `pending`).
+* `PUT / DELETE /api/products/<product_id>/reviews/<review_id>` - Edit (resets status to `pending`) or delete the user's own review.
+* `GET /api/user/reviews` - Fetch all reviews submitted by the current user along with product titles.
 
 ### ⚙️ Admin Panel (`/api/admin/*` – requires `admin` role)
 
@@ -266,4 +266,4 @@ npm run dev -- --port 50012 --host
 
 **Patryk Chatys** 
 
-Project developed for the *Intelligent Applications* course – Semantic Product Search Engine with Generative AI Review Summarization.
+Project developed for the *Intelligent Applications* course - Semantic Product Search Engine with Generative AI Review Summarization.
