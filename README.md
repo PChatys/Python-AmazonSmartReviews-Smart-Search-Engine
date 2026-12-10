@@ -1,17 +1,19 @@
 # 🛒 AmazonSmartReviews — Smart Search Engine
+
 ## 📸 Screenshots
 
 | Semantic Search | Category Catalog & Products |
 | :---: | :---: |
-| <img src="TUTAJ_LINK_Z_GITHUBA_SEMANTIC_SEARCH" alt="Semantic Search" width="100%" /> | <img src="TUTAJ_LINK_Z_GITHUBA_CATALOG" alt="Category Catalog & Products" width="100%" /> |
+| <img src="https://github.com/user-attachments/assets/52037a9e-f6c7-4efa-aa58-7bfcdd44aa7c" alt="Semantic Search" width="100%" /> | <img src="https://github.com/user-attachments/assets/0ca57451-e16c-4c1f-8629-a1bfb6b813b8" alt="Category Catalog and Products" width="100%" /> |
 
 | AI Summary (Gemini Flash) | Reviews & Moderation Queue |
 | :---: | :---: |
-| <img src="TUTAJ_LINK_Z_GITHUBA_AI_SUMMARY" alt="AI Summary" width="100%" /> | <img src="TUTAJ_LINK_Z_GITHUBA_REVIEWS" alt="Reviews & Moderation Queue" width="100%" /> |
+| <img src="https://github.com/user-attachments/assets/4809e9af-b881-47d3-acd7-0cd1ad714ed8" alt="AI Summary" width="100%" /> | <img src="https://github.com/user-attachments/assets/6eb9acc8-3b77-4420-bd19-0742736a1d4d" alt="Reviews and Moderation Queue" width="100%" /> |
 
 | Admin Dashboard | Pending Reviews Moderation |
 | :---: | :---: |
-| <img src="TUTAJ_LINK_Z_GITHUBA_ADMIN_PANEL" alt="Admin Dashboard" width="100%" /> | <img src="TUTAJ_LINK_Z_GITHUBA_PENDING_REVIEWS" alt="Pending Reviews Moderation" width="100%" /> |
+| <img src="https://github.com/user-attachments/assets/9fbe0722-a138-469c-aec9-88be9c26f577" alt="Admin Dashboard" width="100%" /> | <img src="https://github.com/user-attachments/assets/1df48bb3-3605-46d0-a223-57e570adda20" alt="Pending Reviews Moderation" width="100%" /> |
+
 
 **AmazonSmartReviews** is a Big Data & AI full-stack web application for semantic product search and automated consumer review summarization. The system combines vector-based semantic search powered by **Apache Spark (PySpark MLlib)**, generative AI via **Google Gemini**, automated product image retrieval and visual verification using **OpenAI CLIP**, and a reactive web interface built with **SvelteKit**.
 
