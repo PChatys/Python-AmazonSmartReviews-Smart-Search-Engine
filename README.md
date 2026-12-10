@@ -21,7 +21,7 @@
 
 The project is built on the public **Amazon Customer Reviews Dataset**, containing product metadata, categories, numerical ratings, and millions of user text reviews.
 
-* **Data Source:** [ClickHouse Example Datasets – Amazon Reviews](https://clickhouse.com/docs/getting-started/example-datasets/amazon-reviews)
+* **Data Source:** [ClickHouse Example Datasets - Amazon Reviews](https://clickhouse.com/docs/getting-started/example-datasets/amazon-reviews)
 * **Input Data Generation (`backend/generate_data_to_database/generate_filtered_reviews_csv.py`):** Because the raw dataset is too large to be stored in the repository, you must first download the source `.parquet` file, update the file paths and parameters inside `generate_filtered_reviews_csv.py`, and run it to generate the filtered `.csv` file before importing anything into MongoDB or PySpark.
 * **Database Seeding & Vectorization:** The generated `.csv` file is batch-loaded into MongoDB using `backend/create_mongo_db.py` (`pandas` + `bulk_write`) and vectorized with **PySpark MLlib** (`backend/pyspark_amazon.py`, saving the trained pipeline and vectors into `backend/Spark_Amazon/output/Amazon_Search_Model`).
 
