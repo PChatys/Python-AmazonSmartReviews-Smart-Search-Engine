@@ -19,10 +19,6 @@ frontend/build/
 checkpoints_amazon_pipeline/
 *.log
 *.csv
-*.parquet
-backend/Spark_Amazon/output/
 checkpoints_amazon_pipeline/
 *.csv
-*.parquet
-backend/Spark_Amazon/output/
 checkpoints_amazon_pipeline/
