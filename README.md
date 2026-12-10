@@ -1,7 +1,17 @@
 # 🛒 AmazonSmartReviews — Smart Search Engine
-| Wyszukiwarka i wyniki | Podsumowanie AI |
+## 📸 Screenshots
+
+| Semantic Search | Category Catalog & Products |
 | :---: | :---: |
-| <img src="https://github.com/user-attachments/assets/f4b55812-3dec-41d5-a384-6287b88d77e6" alt="Wyszukiwarka" width="100%" /> | <img src="https://github.com/user-attachments/assets/fd1ccb47-133a-4f9b-b845-f203ca021546" alt="Podsumowanie AI" width="100%" /> |
+| <img src="TUTAJ_LINK_Z_GITHUBA_SEMANTIC_SEARCH" alt="Semantic Search" width="100%" /> | <img src="TUTAJ_LINK_Z_GITHUBA_CATALOG" alt="Category Catalog & Products" width="100%" /> |
+
+| AI Summary (Gemini Flash) | Reviews & Moderation Queue |
+| :---: | :---: |
+| <img src="TUTAJ_LINK_Z_GITHUBA_AI_SUMMARY" alt="AI Summary" width="100%" /> | <img src="TUTAJ_LINK_Z_GITHUBA_REVIEWS" alt="Reviews & Moderation Queue" width="100%" /> |
+
+| Admin Dashboard | Pending Reviews Moderation |
+| :---: | :---: |
+| <img src="TUTAJ_LINK_Z_GITHUBA_ADMIN_PANEL" alt="Admin Dashboard" width="100%" /> | <img src="TUTAJ_LINK_Z_GITHUBA_PENDING_REVIEWS" alt="Pending Reviews Moderation" width="100%" /> |
 
 **AmazonSmartReviews** is a Big Data & AI full-stack web application for semantic product search and automated consumer review summarization. The system combines vector-based semantic search powered by **Apache Spark (PySpark MLlib)**, generative AI via **Google Gemini**, automated product image retrieval and visual verification using **OpenAI CLIP**, and a reactive web interface built with **SvelteKit**.
 
