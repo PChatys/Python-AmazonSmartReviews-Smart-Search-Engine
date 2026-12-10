@@ -18,7 +18,7 @@ frontend/build/
 # Duże pliki tymczasowe, logi i modele Sparka (opcjonalnie)
 checkpoints_amazon_pipeline/
 *.log
-*.csv
+
 checkpoints_amazon_pipeline/
-*.csv
+
 checkpoints_amazon_pipeline/
