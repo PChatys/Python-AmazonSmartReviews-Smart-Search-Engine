@@ -1,5 +1,7 @@
 # 🛒 AmazonSmartReviews — Smart Search Engine
 
+**AmazonSmartReviews** is a Big Data & AI full-stack web application for semantic product search and automated consumer review summarization. The system combines vector-based semantic search powered by **Apache Spark (PySpark MLlib)**, generative AI via **Google Gemini**, automated product image retrieval and visual verification using **OpenAI CLIP**, and a reactive web interface built with **SvelteKit**.
+
 ## 📸 Screenshots
 
 | Semantic Search | Category Catalog & Products |
@@ -14,8 +16,6 @@
 | :---: | :---: |
 | <img src="https://github.com/user-attachments/assets/9fbe0722-a138-469c-aec9-88be9c26f577" alt="Admin Dashboard" width="100%" /> | <img src="https://github.com/user-attachments/assets/1df48bb3-3605-46d0-a223-57e570adda20" alt="Pending Reviews Moderation" width="100%" /> |
 
-
-**AmazonSmartReviews** is a Big Data & AI full-stack web application for semantic product search and automated consumer review summarization. The system combines vector-based semantic search powered by **Apache Spark (PySpark MLlib)**, generative AI via **Google Gemini**, automated product image retrieval and visual verification using **OpenAI CLIP**, and a reactive web interface built with **SvelteKit**.
 
 ## 📊 Data Source & Preprocessing (ETL)
 
