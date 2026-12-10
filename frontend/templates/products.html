@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Wyszukiwarka Produktów TF-IDF</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <h2>Inteligentne wyszukiwanie produktów</h2>
+        <p>Wpisz dowolne słowa kluczowe, cechy lub wymagania (np. <i>wireless mouse bluetooth</i>), aby odnaleźć produkt za pomocą wektorów TF-IDF.</p>
+        <form action="/go_search" method="post">
+          <input type="text" name="query" placeholder="Wpisz frazę wyszukiwania..." required />
+          <button type="submit">Uruchom analizę Spark</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h1>Przykładowe produkty z kolekcji MongoDB (do testów)</h1>
+        <ul class="product-list">
+          {% for p in products %}
+          <li>
+            <strong>{{ p.title }}</strong> | Kategoria: <i>{{ p.category }}</i> 
+            — <a href="/szukaj/{{ p.title }}">Szukaj semantycznie podobnych</a>
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+
+      <div class="nav-links">
+        <a href="/">Powrót do strony głównej</a>
+      </div>
+    </div>
+  </body>
+</html>

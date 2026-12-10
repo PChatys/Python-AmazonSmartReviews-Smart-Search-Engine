@@ -1,0 +1,153 @@
+:root {
+    --primary-color: #2563eb;
+    --primary-hover: #1d4ed8;
+    --background-color: #f8fafc;
+    --surface-color: #ffffff;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --border-color: #e2e8f0;
+    --warning-color: #f59e0b;
+    --radius: 8px;
+    --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-main);
+    line-height: 1.5;
+}
+
+/* Globalne klasy pomocnicze */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.btn {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: var(--radius);
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: var(--primary-hover);
+}
+
+.btn:disabled {
+    background-color: var(--text-muted);
+    cursor: not-allowed;
+}
+
+.card {
+    background-color: var(--surface-color);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border-color);
+    padding: 20px;
+}
+
+.auth-card {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.auth-card input { padding: 12px; border: 1px solid #cbd5e1; border-radius: 6px; }
+.auth-card button { padding: 12px; background: #f97316; color: white; border: none; border-radius: 6px; cursor: pointer; }
+
+
+
+/* --- NOWOCZESNY WYGLĄD PODSUMOWANIA AI --- */
+.ai-summary {
+    background: linear-gradient(135deg, #f8fcf8 0%, #faf5ff 100%);
+    border: 1px solid #d8b4fe;
+    box-shadow: 0 4px 20px rgba(168, 85, 247, 0.08);
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.ai-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #f3e8ff;
+    padding-bottom: 15px;
+}
+
+.ai-header h2 {
+    color: #7e22ce;
+    margin: 0;
+    font-size: 1.4rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.ai-content {
+    color: #1e293b;
+    font-size: 1.02rem;
+    line-height: 1.7;
+}
+
+/* Stylizacja nagłówków wygenerowanych przez AI (Zalety / Wady) */
+.ai-content h4 {
+    font-size: 1.15rem;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #6b21a8;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+
+.ai-content h4:has-text("Zalety"), 
+.ai-content h4 {
+}
+
+/* Kafelki dla punktów z podsumowania */
+.ai-bullet-item {
+    background: #ffffff;
+    border: 1px solid #e9d5ff;
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+    transition: transform 0.15s ease;
+}
+
+.ai-bullet-item:hover {
+    transform: translateX(4px);
+    border-color: #c084fc;
+}
+
+/* Styl  Gemini */
+.badge {
+    background: linear-gradient(135deg, #9333ea 0%, #c084fc 100%);
+    color: white;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    box-shadow: 0 2px 6px rgba(147, 51, 234, 0.3);
+}

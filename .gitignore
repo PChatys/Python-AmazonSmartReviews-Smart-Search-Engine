@@ -1,0 +1,28 @@
+# Środowiska wirtualne i Python
+venv/
+venv311/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Zmienne środowiskowe (klucze API i sekrety!)
+.env
+backend/.env
+
+# Frontend (Node / SvelteKit)
+node_modules/
+frontend/node_modules/
+frontend/.svelte-kit/
+frontend/build/
+
+# Duże pliki tymczasowe, logi i modele Sparka (opcjonalnie)
+checkpoints_amazon_pipeline/
+*.log
+*.csv
+*.parquet
+backend/Spark_Amazon/output/
+checkpoints_amazon_pipeline/
+*.csv
+*.parquet
+backend/Spark_Amazon/output/
+checkpoints_amazon_pipeline/

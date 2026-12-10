@@ -1,0 +1,45 @@
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Wyniki analizy dla zapytania: <i>"{{ query }}"</i></h1>
+      </div>
+
+    {% if results %}
+    <div class="card">
+      <h2>Znalezione produkty</h2>
+      <table>
+        {% for product in results %}
+        <tr>
+          <td><code>{{ product.product_id }}</code></td>
+          <td><strong>{{ product.title }}</strong></td>
+          <td>{{ product.category }}</td>
+          <td>{{ "%.2f"|format(product.rating) if product.rating else "N/A" }} ⭐</td>
+          <td><code>{{ "%.4f"|format(product.score) }}</code></td>
+        </tr>
+        {% endfor %}
+      </table>
+
+      <div class="pagination">
+        {% if page > 1 %}
+          <a href="{{ url_for('search_results_html', query=query, page=page-1) }}" class="nav-btn">« Poprzednia</a>
+        {% else %}
+          <span class="nav-btn disabled">« Poprzednia</span>
+        {% endif %}
+
+        <span class="page-info">Strona {{ page }} z {{ total_pages }}</span>
+
+        {% if page < total_pages %}
+          <a href="{{ url_for('search_results_html', query=query, page=page+1) }}" class="nav-btn">Następna »</a>
+        {% else %}
+          <span class="nav-btn disabled">Następna »</span>
+        {% endif %}
+      </div>
+    </div>
+    {% endif %}
+
+    <div class="nav-links">
+      <a href="/produkty">Powrót do wyszukiwarki</a>
+      <a href="/">Powrót do pulpitu głównego</a>
+    </div>
+  </div>
+</body>
